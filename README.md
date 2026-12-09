@@ -4,9 +4,11 @@ Trabajo en **arquitectura de software y desarrollo con agentes de IA**. Soy téc
 
 ## Arquitectura de software e IA
 
+![Claude Code](assets/badges/claude-code.svg) ![Codex CLI](assets/badges/codex-cli.svg) ![OpenCode](assets/badges/opencode.svg) ![Cline](assets/badges/cline.svg) ![Kilo](assets/badges/kilo.svg)
+
 En **Pampatech** trabajo en la arquitectura de una plataforma de software, con foco en diseño de servicios, despliegues y pruebas de integración.
 
-También desarrollo herramientas para integrar agentes de IA al trabajo de programación. Las uso para configurar modelos en distintas CLIs, delegar tareas de código y revisión, y operar modelos de lenguaje en infraestructura local.
+Desarrollo integraciones para delegar tareas y revisiones de código entre agentes, configurar modelos en distintas CLIs y trabajar con inferencia local.
 
 ## Proyectos personales en preparación
 
