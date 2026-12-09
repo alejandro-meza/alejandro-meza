@@ -1,0 +1,24 @@
+# Alejandro Meza
+
+Trabajo en **arquitectura de software y desarrollo con agentes de IA**. Soy técnico electromecánico y mi experiencia en electrónica abarca desde el diseño de placas y firmware hasta la fabricación y las pruebas de equipos.
+
+## Arquitectura de software e IA
+
+En **Pampatech** trabajo en la arquitectura de una plataforma de software, con foco en diseño de servicios, despliegues y pruebas de integración.
+
+También desarrollo herramientas para integrar agentes de IA al trabajo de programación. Las uso para configurar modelos en distintas CLIs, delegar tareas de código y revisión, y operar modelos de lenguaje en infraestructura local.
+
+## Proyectos personales en preparación
+
+- **`clisr`** reúne el catálogo de modelos y la configuración de varias CLIs de IA. Está pensado para quienes alternan entre herramientas como Cline, OpenCode y Kilo.
+- **`logolith`** genera muestras de logos en ASCII para herramientas de terminal. Permite comparar opciones antes de elegir cómo mostrar el nombre de una CLI.
+
+## Electrónica y sistemas embebidos
+
+Durante seis años desarrollé electrónica industrial. Trabajé en diseño de PCB con KiCad, integración con carcasas 3D, bancos de prueba y coordinación con proveedores para fabricar y ensamblar placas.
+
+En **MCU Electrónica** trabajé en el desarrollo de taxímetros y odómetros, incluido firmware para microcontroladores PIC. Sigo usando ese enfoque de diseño, fabricación y prueba para trabajar en software. [MCU Electrónica](https://www.mcuelectronica.com.ar/)
+
+Un ejemplo de mi trabajo en embebidos es mi biblioteca en C++ para el reloj DS1307, con ejemplos para Arduino. [RTC_DS1307_Library](https://github.com/alejandro-meza/RTC_DS1307_Library)
+
+[LinkedIn](https://www.linkedin.com/in/alejandro-m-0078ba216/)
