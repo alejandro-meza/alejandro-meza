@@ -1,5 +1,7 @@
 # Alejandro Meza
 
+**Español** · [English](README.en.md) · [Português (Brasil)](README.pt-BR.md)
+
 Trabajo en **arquitectura de software y desarrollo con agentes de IA**. Soy técnico electromecánico y mi experiencia en electrónica abarca desde el diseño de placas y firmware hasta la fabricación y las pruebas de equipos.
 
 ## Arquitectura de software e IA
