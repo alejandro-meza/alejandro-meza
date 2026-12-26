@@ -2,13 +2,13 @@
 
 [Español](README.md) · **English** · [Português (Brasil)](README.pt-BR.md)
 
-I work on **software architecture and development with AI agents**. I'm an electromechanical technician with a background in electronics, from PCB and firmware design to manufacturing and testing equipment.
+I work on **software architecture and development with AI agents** at Pampa Technologies and, in parallel, I run **MCU Electrónica**, the electronics company I founded in 2012. I am an electromechanical technician, and my experience ranges from board design and firmware to manufacturing and equipment testing.
 
 ## Software architecture and AI
 
 ![Claude Code](assets/badges/claude-code.svg) ![Codex CLI](assets/badges/codex-cli.svg) ![OpenCode](assets/badges/opencode.svg) ![Cline](assets/badges/cline.svg) ![Kilo](assets/badges/kilo.svg) ![Antigravity CLI](assets/badges/antigravity-cli.svg) ![Kimi CLI](assets/badges/kimi-cli.svg) ![Pi](assets/badges/pi.svg) ![Lumo Code](assets/badges/lumo-code.svg) ![Kiro CLI](assets/badges/kiro-cli.svg) ![Freebuff](assets/badges/freebuff.svg) ![Ollama](assets/badges/ollama.svg)
 
-At **Pampatech**, I work on the architecture of a software platform, focusing on service design, deployments, and integration testing.
+I have worked since 2021 at **[Pampa Technologies](https://pampatech.com)**, a California company that integrates mobile robots for the automotive industry. I started out designing electronic boards for automated guided vehicles (AGVs) and other control devices, and today I develop software with AI for **[luli.ai](https://luli.ai)**, its platform for coordinating elder care. I work on the architecture, focusing on service design, deployments, and integration testing.
 
 I build integrations to delegate coding tasks and code reviews across agents, configure models across different CLIs, and run inference locally.
 
@@ -20,9 +20,9 @@ I build integrations to delegate coding tasks and code reviews across agents, co
 
 ## Electronics and embedded systems
 
-I spent six years developing industrial electronics. My work included PCB design in KiCad, integration with 3D enclosures, test benches, and coordinating PCB fabrication and assembly with suppliers.
+In 2012 I founded **[MCU Electrónica](https://www.mcuelectronica.com.ar/)**, which I still run in parallel. There I design and manufacture electronic equipment: taximeters and odometers, a digitizer for ABS sensors, and a photoelectric people counter. One of the first projects was a [USB programmable sequencer](https://www.mcuelectronica.com.ar/secuenciador.html), with a board I made by hand.
 
-At **MCU Electrónica**, I worked on taximeters and odometers, including firmware for PIC microcontrollers. I bring the same focus on design, manufacturing, and testing to my software work. [MCU Electrónica](https://www.mcuelectronica.com.ar/)
+My experience includes PCB design with KiCad, firmware for PIC microcontrollers, integration with 3D enclosures, test benches, and coordination with suppliers to manufacture and assemble boards. I bring the same focus on design, manufacturing, and testing to my software work.
 
 One example of my embedded work is a C++ library for the DS1307 real-time clock, based on [DS1307RTC](https://github.com/PaulStoffregen/DS1307RTC), to which I added 12/24-hour modes, square wave output, RAM access and Arduino examples. [RTC_DS1307_Library](https://github.com/alejandro-meza/RTC_DS1307_Library)
 

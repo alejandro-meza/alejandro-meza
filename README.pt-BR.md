@@ -2,13 +2,13 @@
 
 [Español](README.md) · [English](README.en.md) · **Português (Brasil)**
 
-Atuo em **arquitetura de software e desenvolvimento com agentes de IA**. Sou técnico em eletromecânica e minha experiência em eletrônica vai do projeto de placas e firmware à fabricação e aos testes de equipamentos.
+Trabalho com **arquitetura de software e desenvolvimento com agentes de IA** na Pampa Technologies e, em paralelo, dirijo a **MCU Electrónica**, a empresa de eletrônica que fundei em 2012. Sou técnico em eletromecânica, e minha experiência vai do projeto de placas e firmware à fabricação e aos testes de equipamentos.
 
 ## Arquitetura de software e IA
 
 ![Claude Code](assets/badges/claude-code.svg) ![Codex CLI](assets/badges/codex-cli.svg) ![OpenCode](assets/badges/opencode.svg) ![Cline](assets/badges/cline.svg) ![Kilo](assets/badges/kilo.svg) ![Antigravity CLI](assets/badges/antigravity-cli.svg) ![Kimi CLI](assets/badges/kimi-cli.svg) ![Pi](assets/badges/pi.svg) ![Lumo Code](assets/badges/lumo-code.svg) ![Kiro CLI](assets/badges/kiro-cli.svg) ![Freebuff](assets/badges/freebuff.svg) ![Ollama](assets/badges/ollama.svg)
 
-Na **Pampatech**, trabalho na arquitetura de uma plataforma de software, com foco em projeto de serviços, implantações e testes de integração.
+Trabalho desde 2021 na **[Pampa Technologies](https://pampatech.com)**, uma empresa da Califórnia que integra robôs móveis para a indústria automotiva. Comecei projetando placas eletrônicas para veículos guiados automaticamente (AGVs) e outros dispositivos de controle, e hoje desenvolvo software com IA para a **[luli.ai](https://luli.ai)**, sua plataforma para coordenar o cuidado de pessoas idosas. Trabalho na arquitetura, com foco em projeto de serviços, implantações e testes de integração.
 
 Desenvolvo integrações para delegar tarefas e revisões de código entre agentes, configurar modelos em diferentes CLIs e trabalhar com inferência local.
 
@@ -20,9 +20,9 @@ Desenvolvo integrações para delegar tarefas e revisões de código entre agent
 
 ## Eletrônica e sistemas embarcados
 
-Durante seis anos, desenvolvi eletrônica industrial. Trabalhei com projeto de placas de circuito impresso no KiCad, integração com gabinetes 3D, bancadas de teste e coordenação com fornecedores para fabricar e montar placas.
+Em 2012, fundei a **[MCU Electrónica](https://www.mcuelectronica.com.ar/)**, que continuo conduzindo em paralelo. Lá, projeto e fabrico equipamentos eletrônicos: taxímetros e hodômetros, um digitalizador para sensores ABS e um contador fotoelétrico de pessoas. Um dos primeiros projetos foi um [sequenciador programável por USB](https://www.mcuelectronica.com.ar/secuenciador.html), com uma placa que fabriquei à mão.
 
-Na **MCU Electrónica**, trabalhei no desenvolvimento de taxímetros e hodômetros, incluindo firmware para microcontroladores PIC. Aplico ao desenvolvimento de software a mesma atenção ao projeto, à fabricação e aos testes. [MCU Electrónica](https://www.mcuelectronica.com.ar/)
+Minha experiência inclui projeto de PCB com KiCad, firmware para microcontroladores PIC, integração com gabinetes 3D, bancadas de teste e coordenação com fornecedores para fabricar e montar placas. Aplico ao desenvolvimento de software a mesma atenção ao projeto, à fabricação e aos testes.
 
 Um exemplo do meu trabalho com sistemas embarcados é uma biblioteca em C++ para o relógio de tempo real DS1307, baseada na [DS1307RTC](https://github.com/PaulStoffregen/DS1307RTC), à qual acrescentei modos de 12/24 horas, saída de onda quadrada, acesso à RAM e exemplos para Arduino. [RTC_DS1307_Library](https://github.com/alejandro-meza/RTC_DS1307_Library)
 
