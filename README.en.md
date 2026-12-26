@@ -12,11 +12,11 @@ I have worked since 2021 at **[Pampa Technologies](https://pampatech.com)**, a C
 
 I build integrations to delegate coding tasks and code reviews across agents, configure models across different CLIs, and run inference locally.
 
-## Personal projects in development
+## Personal projects
 
-- **`clisr`** brings model catalogs and configuration together across AI CLIs. It's designed for people who switch between tools such as Cline, OpenCode, and Kilo.
-- [**`logolith`**](https://github.com/alejandro-meza/logolith) generates ASCII logo samples for terminal tools, so you can compare designs before choosing how to display a CLI's name.
-- **Telltales** is a status line for Claude Code. It also includes a preset for Codex's native status line.
+- [**`logolith`**](https://github.com/alejandro-meza/logolith) generates ASCII logo samples for terminal tools, so you can compare designs before choosing how to display a CLI's name. Install it with `uv tool install logolith`.
+- **`clisr`** (in development) brings model catalogs and configuration together across AI CLIs. It's designed for people who switch between tools such as Cline, OpenCode, and Kilo.
+- **Telltales** (in development) is a status line for Claude Code. It also includes a preset for Codex's native status line.
 
 ## Electronics and embedded systems
 

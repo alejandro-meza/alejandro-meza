@@ -12,11 +12,11 @@ Je travaille depuis 2021 chez **[Pampa Technologies](https://pampatech.com)**, u
 
 Je développe des intégrations pour déléguer des tâches de programmation et des revues de code entre agents, configurer des modèles dans différentes CLI et exécuter l'inférence en local.
 
-## Projets personnels en préparation
+## Projets personnels
 
-- **`clisr`** réunit le catalogue de modèles et la configuration de plusieurs CLI d'IA. Il s'adresse à celles et ceux qui alternent entre des outils comme Cline, OpenCode et Kilo.
-- [**`logolith`**](https://github.com/alejandro-meza/logolith) génère des échantillons de logos ASCII pour les outils de terminal. Il permet de comparer plusieurs options avant de choisir comment afficher le nom d'une CLI.
-- **Telltales** est une barre d'état pour Claude Code. Il comprend aussi un préréglage pour la barre d'état native de Codex.
+- [**`logolith`**](https://github.com/alejandro-meza/logolith) génère des échantillons de logos ASCII pour les outils de terminal. Il permet de comparer plusieurs options avant de choisir comment afficher le nom d'une CLI. Installation : `uv tool install logolith`.
+- **`clisr`** (en préparation) réunit le catalogue de modèles et la configuration de plusieurs CLI d'IA. Il s'adresse à celles et ceux qui alternent entre des outils comme Cline, OpenCode et Kilo.
+- **Telltales** (en préparation) est une barre d'état pour Claude Code. Il comprend aussi un préréglage pour la barre d'état native de Codex.
 
 ## Électronique et systèmes embarqués
 
