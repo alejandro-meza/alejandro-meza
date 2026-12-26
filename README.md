@@ -24,6 +24,6 @@ Durante seis años desarrollé electrónica industrial. Trabajé en diseño de P
 
 En **MCU Electrónica** trabajé en el desarrollo de taxímetros y odómetros, incluido firmware para microcontroladores PIC. Sigo usando ese enfoque de diseño, fabricación y prueba para trabajar en software. [MCU Electrónica](https://www.mcuelectronica.com.ar/)
 
-Un ejemplo de mi trabajo en embebidos es mi biblioteca en C++ para el reloj DS1307, con ejemplos para Arduino. [RTC_DS1307_Library](https://github.com/alejandro-meza/RTC_DS1307_Library)
+Un ejemplo de mi trabajo en embebidos es una biblioteca en C++ para el reloj DS1307, basada en [DS1307RTC](https://github.com/PaulStoffregen/DS1307RTC), a la que le agregué modo 12/24 h, salida de onda cuadrada, acceso a la RAM y ejemplos para Arduino. [RTC_DS1307_Library](https://github.com/alejandro-meza/RTC_DS1307_Library)
 
 [LinkedIn](https://www.linkedin.com/in/alejandro-m-0078ba216/)

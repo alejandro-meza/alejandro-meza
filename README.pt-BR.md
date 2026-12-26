@@ -24,6 +24,6 @@ Durante seis anos, desenvolvi eletrônica industrial. Trabalhei com projeto de p
 
 Na **MCU Electrónica**, trabalhei no desenvolvimento de taxímetros e hodômetros, incluindo firmware para microcontroladores PIC. Aplico ao desenvolvimento de software a mesma atenção ao projeto, à fabricação e aos testes. [MCU Electrónica](https://www.mcuelectronica.com.ar/)
 
-Um exemplo do meu trabalho com sistemas embarcados é a biblioteca em C++ que desenvolvi para o relógio de tempo real DS1307, com exemplos para Arduino. [RTC_DS1307_Library](https://github.com/alejandro-meza/RTC_DS1307_Library)
+Um exemplo do meu trabalho com sistemas embarcados é uma biblioteca em C++ para o relógio de tempo real DS1307, baseada na [DS1307RTC](https://github.com/PaulStoffregen/DS1307RTC), à qual acrescentei modos de 12/24 horas, saída de onda quadrada, acesso à RAM e exemplos para Arduino. [RTC_DS1307_Library](https://github.com/alejandro-meza/RTC_DS1307_Library)
 
 [LinkedIn](https://www.linkedin.com/in/alejandro-m-0078ba216/)

@@ -24,6 +24,6 @@ I spent six years developing industrial electronics. My work included PCB design
 
 At **MCU Electrónica**, I worked on taximeters and odometers, including firmware for PIC microcontrollers. I bring the same focus on design, manufacturing, and testing to my software work. [MCU Electrónica](https://www.mcuelectronica.com.ar/)
 
-One example of my embedded work is a C++ library for the DS1307 real-time clock, with Arduino examples. [RTC_DS1307_Library](https://github.com/alejandro-meza/RTC_DS1307_Library)
+One example of my embedded work is a C++ library for the DS1307 real-time clock, based on [DS1307RTC](https://github.com/PaulStoffregen/DS1307RTC), to which I added 12/24-hour modes, square wave output, RAM access and Arduino examples. [RTC_DS1307_Library](https://github.com/alejandro-meza/RTC_DS1307_Library)
 
 [LinkedIn](https://www.linkedin.com/in/alejandro-m-0078ba216/)
