@@ -30,7 +30,6 @@ env/
 Thumbs.db
 
 # Agentes: instrucciones de esta máquina, no del proyecto.
-# Las reglas que sí se publican viven en CONTRIBUTING.md.
 AGENTS.md
 CLAUDE.md
 GEMINI.md
