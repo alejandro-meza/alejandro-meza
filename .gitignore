@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg
+*.egg-info/
+.eggs/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs / editores / sistema
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Agentes: instrucciones de esta máquina, no del proyecto.
+# Las reglas que sí se publican viven en CONTRIBUTING.md.
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+
+# Agentes: instalaciones. Se ignora el directorio ENTERO, nunca un inventario.
+.claude/
+.codex/
+.agents/
+.cursor/
+.kilo/
+.kimi-code/
+.kilocode/
+
+# Estado de sesión: describe una sesión en una máquina.
+HANDOFF.md
+PITFALLS.md
+PLAN.md
+PLAN-*.md
+.handoff/
+
+# Material de trabajo que no es el proyecto.
+.local/
+/docs/private/
+
+# Secretos: la config real se oculta, el ejemplo se publica.
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.key
+*.pem
