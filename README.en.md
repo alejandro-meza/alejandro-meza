@@ -2,13 +2,13 @@
 
 [Español](README.md) · **English** · [Português (Brasil)](README.pt-BR.md)
 
-I work on **software architecture and development with AI agents** at Pampa Technologies and, in parallel, I run **MCU Electrónica**, the electronics company I founded in 2012. I am an electromechanical technician, and my experience ranges from board design and firmware to manufacturing and equipment testing.
+I work on **software architecture and development with AI agents** at Pampa Technologies and **luli.ai** and, in parallel, I run **MCU Electrónica**, the electronics company I founded in 2012. I am an electromechanical technician, and my experience ranges from board design and firmware to manufacturing and equipment testing.
 
 ## Software architecture and AI
 
 ![Claude Code](assets/badges/claude-code.svg) ![Codex CLI](assets/badges/codex-cli.svg) ![OpenCode](assets/badges/opencode.svg) ![Cline](assets/badges/cline.svg) ![Kilo](assets/badges/kilo.svg) ![Antigravity CLI](assets/badges/antigravity-cli.svg) ![Kimi CLI](assets/badges/kimi-cli.svg) ![Pi](assets/badges/pi.svg) ![Lumo Code](assets/badges/lumo-code.svg) ![Kiro CLI](assets/badges/kiro-cli.svg) ![Freebuff](assets/badges/freebuff.svg) ![Ollama](assets/badges/ollama.svg)
 
-I have worked since 2021 at **[Pampa Technologies](https://pampatech.com)**, a California company that integrates mobile robots for the automotive industry. I started out designing electronic boards for automated guided vehicles (AGVs) and other control devices, and today I develop software with AI for **[luli.ai](https://luli.ai)**, its platform for coordinating elder care. I work on the architecture, focusing on service design, deployments, and integration testing.
+I have worked since 2021 at **[Pampa Technologies](https://pampatech.com)**, a California company that integrates mobile robots for the automotive industry. I started out designing electronic boards for automated guided vehicles (AGVs) and other control devices, and today I develop software with AI for **[luli.ai](https://luli.ai)**, a platform born at Pampa for coordinating elder care. I work on the architecture, focusing on service design, deployments, and integration testing.
 
 I build integrations to delegate coding tasks and code reviews across agents, configure models across different CLIs, and run inference locally.
 

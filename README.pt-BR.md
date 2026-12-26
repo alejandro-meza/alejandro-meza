@@ -2,13 +2,13 @@
 
 [Español](README.md) · [English](README.en.md) · **Português (Brasil)**
 
-Trabalho com **arquitetura de software e desenvolvimento com agentes de IA** na Pampa Technologies e, em paralelo, dirijo a **MCU Electrónica**, a empresa de eletrônica que fundei em 2012. Sou técnico em eletromecânica, e minha experiência vai do projeto de placas e firmware à fabricação e aos testes de equipamentos.
+Trabalho com **arquitetura de software e desenvolvimento com agentes de IA** na Pampa Technologies e na **luli.ai** e, em paralelo, dirijo a **MCU Electrónica**, a empresa de eletrônica que fundei em 2012. Sou técnico em eletromecânica, e minha experiência vai do projeto de placas e firmware à fabricação e aos testes de equipamentos.
 
 ## Arquitetura de software e IA
 
 ![Claude Code](assets/badges/claude-code.svg) ![Codex CLI](assets/badges/codex-cli.svg) ![OpenCode](assets/badges/opencode.svg) ![Cline](assets/badges/cline.svg) ![Kilo](assets/badges/kilo.svg) ![Antigravity CLI](assets/badges/antigravity-cli.svg) ![Kimi CLI](assets/badges/kimi-cli.svg) ![Pi](assets/badges/pi.svg) ![Lumo Code](assets/badges/lumo-code.svg) ![Kiro CLI](assets/badges/kiro-cli.svg) ![Freebuff](assets/badges/freebuff.svg) ![Ollama](assets/badges/ollama.svg)
 
-Trabalho desde 2021 na **[Pampa Technologies](https://pampatech.com)**, uma empresa da Califórnia que integra robôs móveis para a indústria automotiva. Comecei projetando placas eletrônicas para veículos guiados automaticamente (AGVs) e outros dispositivos de controle, e hoje desenvolvo software com IA para a **[luli.ai](https://luli.ai)**, sua plataforma para coordenar o cuidado de pessoas idosas. Trabalho na arquitetura, com foco em projeto de serviços, implantações e testes de integração.
+Trabalho desde 2021 na **[Pampa Technologies](https://pampatech.com)**, uma empresa da Califórnia que integra robôs móveis para a indústria automotiva. Comecei projetando placas eletrônicas para veículos guiados automaticamente (AGVs) e outros dispositivos de controle, e hoje desenvolvo software com IA para a **[luli.ai](https://luli.ai)**, uma plataforma nascida na Pampa para coordenar o cuidado de pessoas idosas. Trabalho na arquitetura, com foco em projeto de serviços, implantações e testes de integração.
 
 Desenvolvo integrações para delegar tarefas e revisões de código entre agentes, configurar modelos em diferentes CLIs e trabalhar com inferência local.
 
