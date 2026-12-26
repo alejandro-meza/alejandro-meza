@@ -51,6 +51,7 @@ PLAN-*.md
 .handoff/
 
 # Material de trabajo que no es el proyecto.
+.docs/
 .local/
 /docs/private/
 
