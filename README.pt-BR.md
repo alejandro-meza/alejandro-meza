@@ -6,7 +6,7 @@ Atuo em **arquitetura de software e desenvolvimento com agentes de IA**. Sou té
 
 ## Arquitetura de software e IA
 
-![Claude Code](assets/badges/claude-code.svg) ![Codex CLI](assets/badges/codex-cli.svg) ![OpenCode](assets/badges/opencode.svg) ![Cline](assets/badges/cline.svg) ![Kilo](assets/badges/kilo.svg) ![Antigravity CLI](assets/badges/antigravity-cli.svg) ![Kimi CLI](assets/badges/kimi-cli.svg)
+![Claude Code](assets/badges/claude-code.svg) ![Codex CLI](assets/badges/codex-cli.svg) ![OpenCode](assets/badges/opencode.svg) ![Cline](assets/badges/cline.svg) ![Kilo](assets/badges/kilo.svg) ![Antigravity CLI](assets/badges/antigravity-cli.svg) ![Kimi CLI](assets/badges/kimi-cli.svg) ![Pi](assets/badges/pi.svg) ![Lumo Code](assets/badges/lumo-code.svg) ![Kiro CLI](assets/badges/kiro-cli.svg) ![Freebuff](assets/badges/freebuff.svg) ![Ollama](assets/badges/ollama.svg)
 
 Na **Pampatech**, trabalho na arquitetura de uma plataforma de software, com foco em projeto de serviços, implantações e testes de integração.
 

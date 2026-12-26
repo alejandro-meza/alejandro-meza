@@ -6,7 +6,7 @@ I work on **software architecture and development with AI agents**. I'm an elect
 
 ## Software architecture and AI
 
-![Claude Code](assets/badges/claude-code.svg) ![Codex CLI](assets/badges/codex-cli.svg) ![OpenCode](assets/badges/opencode.svg) ![Cline](assets/badges/cline.svg) ![Kilo](assets/badges/kilo.svg) ![Antigravity CLI](assets/badges/antigravity-cli.svg) ![Kimi CLI](assets/badges/kimi-cli.svg)
+![Claude Code](assets/badges/claude-code.svg) ![Codex CLI](assets/badges/codex-cli.svg) ![OpenCode](assets/badges/opencode.svg) ![Cline](assets/badges/cline.svg) ![Kilo](assets/badges/kilo.svg) ![Antigravity CLI](assets/badges/antigravity-cli.svg) ![Kimi CLI](assets/badges/kimi-cli.svg) ![Pi](assets/badges/pi.svg) ![Lumo Code](assets/badges/lumo-code.svg) ![Kiro CLI](assets/badges/kiro-cli.svg) ![Freebuff](assets/badges/freebuff.svg) ![Ollama](assets/badges/ollama.svg)
 
 At **Pampatech**, I work on the architecture of a software platform, focusing on service design, deployments, and integration testing.
 
