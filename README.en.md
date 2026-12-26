@@ -15,7 +15,7 @@ I build integrations to delegate coding tasks and code reviews across agents, co
 ## Personal projects in development
 
 - **`clisr`** brings model catalogs and configuration together across AI CLIs. It's designed for people who switch between tools such as Cline, OpenCode, and Kilo.
-- **`logolith`** generates ASCII logo samples for terminal tools, so you can compare designs before choosing how to display a CLI's name.
+- [**`logolith`**](https://github.com/alejandro-meza/logolith) generates ASCII logo samples for terminal tools, so you can compare designs before choosing how to display a CLI's name.
 - **Telltales** is a status line for Claude Code. It also includes a preset for Codex's native status line.
 
 ## Electronics and embedded systems

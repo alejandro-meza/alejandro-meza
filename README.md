@@ -15,7 +15,7 @@ Desarrollo integraciones para delegar tareas y revisiones de código entre agent
 ## Proyectos personales en preparación
 
 - **`clisr`** reúne el catálogo de modelos y la configuración de varias CLIs de IA. Está pensado para quienes alternan entre herramientas como Cline, OpenCode y Kilo.
-- **`logolith`** genera muestras de logos en ASCII para herramientas de terminal. Permite comparar opciones antes de elegir cómo mostrar el nombre de una CLI.
+- [**`logolith`**](https://github.com/alejandro-meza/logolith) genera muestras de logos en ASCII para herramientas de terminal. Permite comparar opciones antes de elegir cómo mostrar el nombre de una CLI.
 - **Telltales** es una barra de estado para Claude Code. También incluye un preset para la barra de estado nativa de Codex.
 
 ## Electrónica y sistemas embebidos
