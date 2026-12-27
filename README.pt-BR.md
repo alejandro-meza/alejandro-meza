@@ -15,8 +15,8 @@ Desenvolvo integrações para delegar tarefas e revisões de código entre agent
 ## Projetos pessoais
 
 - [**`logolith`**](https://github.com/alejandro-meza/logolith) gera amostras de logotipos em ASCII para ferramentas de terminal. Permite comparar opções antes de escolher como exibir o nome de uma CLI. Instale com `uv tool install logolith`.
+- [**`telltales`**](https://github.com/alejandro-meza/telltales) é uma barra de status para o Claude Code e o Codex CLI, em Python e Rust. Mostra o contexto, os limites de uso e as skills, e se as ferramentas do projeto estão bem configuradas. Instale com `uv tool install git+https://github.com/alejandro-meza/telltales`.
 - **`clisr`** (em desenvolvimento) reúne o catálogo de modelos e a configuração de várias CLIs de IA. É voltado para quem alterna entre ferramentas como Cline, OpenCode e Kilo.
-- **Telltales** (em desenvolvimento) é uma barra de status para o Claude Code. Também inclui uma configuração predefinida para a barra de status nativa do Codex.
 
 ## Eletrônica e sistemas embarcados
 
