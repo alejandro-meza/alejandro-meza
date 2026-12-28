@@ -16,6 +16,7 @@ I build integrations to delegate coding tasks and code reviews across agents, co
 
 - [**`logolith`**](https://github.com/alejandro-meza/logolith) generates ASCII logo samples for terminal tools, so you can compare designs before choosing how to display a CLI's name. Install it with `uv tool install logolith`.
 - [**`telltales`**](https://github.com/alejandro-meza/telltales) is a status line for Claude Code and Codex CLI, written in Python and Rust. It shows context, usage limits, and skills, and whether the project's tools are set up correctly. Install it with `uv tool install telltales`.
+- [**`afk-bt`**](https://github.com/alejandro-meza/afk-bt) locks your Linux session over Bluetooth when your phone moves away from the PC. It only locks and never unlocks. It has a terminal menu in English and Spanish, and installs from a `.deb` package or with `uv`.
 - **`clisr`** (in development) brings model catalogs and configuration together across AI CLIs. It's designed for people who switch between tools such as Cline, OpenCode, and Kilo.
 
 ## Electronics and embedded systems
