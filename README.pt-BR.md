@@ -16,7 +16,7 @@ Desenvolvo integrações para delegar tarefas e revisões de código entre agent
 
 - [**`logolith`**](https://github.com/alejandro-meza/logolith) gera amostras de logotipos em ASCII para ferramentas de terminal. Permite comparar opções antes de escolher como exibir o nome de uma CLI. Instale com `uv tool install logolith`.
 - [**`telltales`**](https://github.com/alejandro-meza/telltales) é uma barra de status para o Claude Code e o Codex CLI, em Python e Rust. Mostra o contexto, os limites de uso e as skills, e se as ferramentas do projeto estão bem configuradas. Instale com `uv tool install telltales`.
-- [**`afk-bt`**](https://github.com/alejandro-meza/afk-bt) bloqueia a sessão do Linux por Bluetooth quando o celular se afasta do PC. Só bloqueia, nunca desbloqueia. Tem um menu de terminal em inglês e espanhol e pode ser instalado com um pacote `.deb` ou com `uv`.
+- [**`afk-bt`**](https://github.com/alejandro-meza/afk-bt) bloqueia a sessão do Linux por Bluetooth quando o celular se afasta do PC. Só bloqueia, nunca desbloqueia. Tem um menu de terminal em inglês e espanhol e pode ser instalado com `uv tool install afk-bt` ou com um pacote `.deb`.
 - [**`latch`**](https://github.com/alejandro-meza/latch) dá aos agentes de IA um terminal real que continua aberto entre comandos, para que usem programas interativos no Linux. É escrito em Rust, tem um painel em inglês e espanhol e é compilado e instalado com `./install.sh`.
 - **`clisr`** (em desenvolvimento) reúne o catálogo de modelos e a configuração de várias CLIs de IA. É voltado para quem alterna entre ferramentas como Cline, OpenCode e Kilo.
 
