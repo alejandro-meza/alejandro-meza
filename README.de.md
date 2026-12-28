@@ -17,6 +17,7 @@ Ich entwickle Integrationen, um Programmieraufgaben und Code-Reviews zwischen Ag
 - [**`logolith`**](https://github.com/alejandro-meza/logolith) erzeugt ASCII-Logo-Muster für Terminal-Tools. So lassen sich Entwürfe vergleichen, bevor man entscheidet, wie der Name einer CLI dargestellt wird. Installation: `uv tool install logolith`.
 - [**`telltales`**](https://github.com/alejandro-meza/telltales) ist eine Statuszeile für Claude Code und Codex CLI, geschrieben in Python und Rust. Sie zeigt Kontext, Nutzungslimits und Skills und ob die Tools des Projekts richtig eingerichtet sind. Installation: `uv tool install telltales`.
 - [**`afk-bt`**](https://github.com/alejandro-meza/afk-bt) sperrt die Linux-Sitzung per Bluetooth, wenn sich das Handy vom PC entfernt. Es sperrt nur und entsperrt nie. Es hat ein Terminal-Menü auf Englisch und Spanisch und lässt sich als `.deb`-Paket oder mit `uv` installieren.
+- [**`latch`**](https://github.com/alejandro-meza/latch) gibt KI-Agenten ein echtes Terminal, das zwischen den Befehlen offen bleibt, damit sie interaktive Programme unter Linux bedienen können. Es ist in Rust geschrieben, hat ein Menü auf Englisch und Spanisch und wird mit `./install.sh` kompiliert und installiert.
 - **`clisr`** (in Entwicklung) führt den Modellkatalog und die Konfiguration mehrerer KI-CLIs zusammen. Es richtet sich an alle, die zwischen Tools wie Cline, OpenCode und Kilo wechseln.
 
 ## Elektronik und eingebettete Systeme
