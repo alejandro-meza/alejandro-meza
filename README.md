@@ -1,31 +1,31 @@
 # Alejandro Meza
 
-**Español** · [English](README.en.md) · [Português (Brasil)](README.pt-BR.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
+**English** · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
 
-Trabajo en **arquitectura de software y desarrollo con agentes de IA** en Pampa Technologies y **luli.ai** y, en paralelo, dirijo **MCU Electrónica**, la empresa de electrónica que fundé en 2012. Soy técnico electromecánico y mi experiencia abarca desde el diseño de placas y firmware hasta la fabricación y las pruebas de equipos.
+I work on **software architecture and development with AI agents** at Pampa Technologies and **luli.ai** and, in parallel, I run **MCU Electrónica**, the electronics company I founded in 2012. I am an electromechanical technician, and my experience ranges from board design and firmware to manufacturing and equipment testing.
 
-## Arquitectura de software e IA
+## Software architecture and AI
 
 ![Claude Code](assets/badges/claude-code.svg) ![Codex CLI](assets/badges/codex-cli.svg) ![OpenCode](assets/badges/opencode.svg) ![Cline](assets/badges/cline.svg) ![Kilo](assets/badges/kilo.svg) ![Antigravity CLI](assets/badges/antigravity-cli.svg) ![Kimi CLI](assets/badges/kimi-cli.svg) ![Pi](assets/badges/pi.svg) ![Lumo Code](assets/badges/lumo-code.svg) ![Kiro CLI](assets/badges/kiro-cli.svg) ![Freebuff](assets/badges/freebuff.svg) ![Ollama](assets/badges/ollama.svg)
 
-Trabajo desde 2021 en **[Pampa Technologies](https://pampatech.com)**, una empresa de California que integra robots móviles para la industria automotriz. Empecé diseñando placas electrónicas para vehículos de guiado automático (AGV) y otros dispositivos de control, y hoy desarrollo software con IA para **[luli.ai](https://luli.ai)**, una plataforma nacida en Pampa para coordinar el cuidado de personas mayores. Trabajo en la arquitectura, con foco en diseño de servicios, despliegues y pruebas de integración.
+I have worked since 2021 at **[Pampa Technologies](https://pampatech.com)**, a California company that integrates mobile robots for the automotive industry. I started out designing electronic boards for automated guided vehicles (AGVs) and other control devices, and today I develop software with AI for **[luli.ai](https://luli.ai)**, a platform born at Pampa for coordinating elder care. I work on the architecture, focusing on service design, deployments, and integration testing.
 
-Desarrollo integraciones para delegar tareas y revisiones de código entre agentes, configurar modelos en distintas CLIs y trabajar con inferencia local.
+I build integrations to delegate coding tasks and code reviews across agents, configure models across different CLIs, and run inference locally.
 
-## Proyectos personales
+## Personal projects
 
-- [**`logolith`**](https://github.com/alejandro-meza/logolith) genera muestras de logos en ASCII para herramientas de terminal. Permite comparar opciones antes de elegir cómo mostrar el nombre de una CLI. Se instala con `uv tool install logolith`.
-- [**`telltales`**](https://github.com/alejandro-meza/telltales) es una barra de estado para Claude Code y Codex CLI, en Python y Rust. Muestra el contexto, los límites de uso y las skills, y si las herramientas del proyecto están bien configuradas. Se instala con `uv tool install telltales`.
-- [**`afk-bt`**](https://github.com/alejandro-meza/afk-bt) bloquea la sesión de Linux por Bluetooth cuando el celular se aleja de la PC. Solo bloquea, nunca desbloquea. Tiene un menú de terminal en inglés y español, y se instala con `uv tool install afk-bt` o con un paquete `.deb`.
-- [**`latch`**](https://github.com/alejandro-meza/latch) les da a los agentes de IA una terminal real que sigue abierta entre comandos, para que manejen programas interactivos en Linux. Está escrito en Rust, tiene un panel en inglés y español, y se instala compilándolo con `./install.sh`.
-- **`clisr`** (en preparación) reúne el catálogo de modelos y la configuración de varias CLIs de IA. Está pensado para quienes alternan entre herramientas como Cline, OpenCode y Kilo.
+- [**`logolith`**](https://github.com/alejandro-meza/logolith) generates ASCII logo samples for terminal tools, so you can compare designs before choosing how to display a CLI's name. Install it with `uv tool install logolith`.
+- [**`telltales`**](https://github.com/alejandro-meza/telltales) is a status line for Claude Code and Codex CLI, written in Python and Rust. It shows context, usage limits, and skills, and whether the project's tools are set up correctly. Install it with `uv tool install telltales`.
+- [**`afk-bt`**](https://github.com/alejandro-meza/afk-bt) locks your Linux session over Bluetooth when your phone moves away from the PC. It only locks and never unlocks. It has a terminal menu in English and Spanish, and installs with `uv tool install afk-bt` or from a `.deb` package.
+- [**`latch`**](https://github.com/alejandro-meza/latch) gives AI agents a real terminal that stays open between commands, so they can run interactive programs on Linux. It is written in Rust, has a panel in English and Spanish, and is built and installed with `./install.sh`.
+- **`clisr`** (in development) brings model catalogs and configuration together across AI CLIs. It's designed for people who switch between tools such as Cline, OpenCode, and Kilo.
 
-## Electrónica y sistemas embebidos
+## Electronics and embedded systems
 
-En 2012 fundé **[MCU Electrónica](https://www.mcuelectronica.com.ar/)**, que sigo llevando adelante en paralelo. Ahí diseño y fabrico equipos electrónicos: taxímetros y odómetros, un digitalizador para sensores ABS y un contador fotoeléctrico de personas. Uno de los primeros proyectos fue un [secuenciador programable por USB](https://www.mcuelectronica.com.ar/secuenciador.html), con una placa que fabriqué a mano.
+In 2012 I founded **[MCU Electrónica](https://www.mcuelectronica.com.ar/)**, which I still run in parallel. There I design and manufacture electronic equipment: taximeters and odometers, a digitizer for ABS sensors, and a photoelectric people counter. One of the first projects was a [USB programmable sequencer](https://www.mcuelectronica.com.ar/secuenciador.html), with a board I made by hand.
 
-Mi experiencia incluye diseño de PCB con KiCad, firmware para microcontroladores PIC, integración con carcasas 3D, bancos de prueba y coordinación con proveedores para fabricar y ensamblar placas. Aplico ese mismo enfoque de diseño, fabricación y prueba al software.
+My experience includes PCB design with KiCad, firmware for PIC microcontrollers, integration with 3D enclosures, test benches, and coordination with suppliers to manufacture and assemble boards. I bring the same focus on design, manufacturing, and testing to my software work.
 
-Un ejemplo de mi trabajo en embebidos es una biblioteca en C++ para el reloj DS1307, basada en [DS1307RTC](https://github.com/PaulStoffregen/DS1307RTC), a la que le agregué modo 12/24 h, salida de onda cuadrada, acceso a la RAM y ejemplos para Arduino. [RTC_DS1307_Library](https://github.com/alejandro-meza/RTC_DS1307_Library)
+One example of my embedded work is a C++ library for the DS1307 real-time clock, based on [DS1307RTC](https://github.com/PaulStoffregen/DS1307RTC), to which I added 12/24-hour modes, square wave output, RAM access and Arduino examples. [RTC_DS1307_Library](https://github.com/alejandro-meza/RTC_DS1307_Library)
 
 [LinkedIn](https://www.linkedin.com/in/alejandro-m-0078ba216/)

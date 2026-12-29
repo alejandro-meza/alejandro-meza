@@ -1,6 +1,6 @@
 # Alejandro Meza
 
-[Español](README.md) · [English](README.en.md) · [Português (Brasil)](README.pt-BR.md) · [Deutsch](README.de.md) · **Français**
+[English](README.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Deutsch](README.de.md) · **Français**
 
 Je travaille sur **l'architecture logicielle et le développement avec des agents d'IA** chez Pampa Technologies et **luli.ai** et, en parallèle, je dirige **MCU Electrónica**, l'entreprise d'électronique que j'ai fondée en 2012. Je suis technicien en électromécanique, et mon expérience va de la conception de cartes et du firmware à la fabrication et aux tests d'équipements.
 
